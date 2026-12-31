@@ -26,6 +26,18 @@ Beginner-friendly HTML5 solutions for **Web Designing Workshop-1 Assignment Ques
 17. [Assignment 17: Form Attributes and Input Validation](assignment17.html)
 18. [Assignment 18: Mini Project: Accessible Student Admission Page](assignment18.html)
 
+## Experiments List
+1. [Experiment 1: Course Curriculum](experiments/experiment01.html)
+2. [Experiment 2: News Website](experiments/experiment02.html)
+3. [Experiment 3: College Timetable](experiments/experiment03.html)
+4. [Experiment 4: Hotel Room Booking Form](experiments/experiment04.html)
+5. [Experiment 5: Student Registration Form](experiments/experiment05.html)
+6. [Experiment 6: E-commerce Product Page](experiments/experiment06.html)
+7. [Experiment 7: Navigation Menu](experiments/experiment07.html)
+8. [Experiment 8: Student Profile Cards](experiments/experiment08.html)
+9. [Experiment 9: Responsive Product Grid](experiments/experiment09.html)
+10. [Experiment 10: Responsive E-commerce Navbar](experiments/experiment10.html)
+
 ## Assets
 - `assets/college.svg` — Sample image used in Assignments 8, 10, 11, and 18.
 - `assets/sample-audio.wav` — Sample audio file used in Assignment 10.
