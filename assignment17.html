@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 17 - Form Attributes and Input Validation</title>
+    <style>
+        form {
+            max-width: 450px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 14px;
+            padding: 8px 16px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form Attributes and Validation</h1>
+
+    <form action="#" method="post" autocomplete="on">
+        <label for="college">College Name (Read Only):</label>
+        <input type="text" id="college" name="college" value="ABC Engineering College" readonly>
+
+        <label for="code">Form Code (Disabled):</label>
+        <input type="text" id="code" name="code" value="WD-2026" disabled>
+
+        <label for="username">Username (Required, 4-15 characters):</label>
+        <input type="text" id="username" name="username" minlength="4" maxlength="15" placeholder="Enter username" autofocus required>
+
+        <label for="email">Email (Required):</label>
+        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+
+        <label for="phone">Phone (10 digits only):</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="9876543210" title="Enter a 10-digit mobile number" required>
+
+        <label for="age">Age (17 to 30):</label>
+        <input type="number" id="age" name="age" min="17" max="30" step="1" required>
+
+        <label for="password">Password (minimum 6 characters):</label>
+        <input type="password" id="password" name="password" minlength="6" autocomplete="new-password" required>
+
+        <button type="submit">Validate and Submit</button>
+        <button type="reset">Clear</button>
+    </form>
+</body>
+</html>

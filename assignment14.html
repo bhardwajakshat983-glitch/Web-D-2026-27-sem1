@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 14 - Nested and Responsive Tables</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+        thead {
+            background-color: #dbeafe;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+        .responsive-table {
+            min-width: 700px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Nested and Responsive Tables</h1>
+
+    <h2>1. Nested Table</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Subject Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Aarav Sharma</td>
+                <td>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Marks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>HTML</td>
+                                <td>92</td>
+                            </tr>
+                            <tr>
+                                <td>CSS</td>
+                                <td>88</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>2. Responsive Table</h2>
+    <p>Resize the browser window smaller to scroll horizontally through the table.</p>
+    <div class="table-wrapper">
+        <table class="responsive-table">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Branch</th>
+                    <th>Semester</th>
+                    <th>HTML</th>
+                    <th>CSS</th>
+                    <th>JS</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>101</td>
+                    <td>Aarav</td>
+                    <td>CSE</td>
+                    <td>1</td>
+                    <td>90</td>
+                    <td>85</td>
+                    <td>88</td>
+                    <td>263</td>
+                </tr>
+                <tr>
+                    <td>102</td>
+                    <td>Diya</td>
+                    <td>IT</td>
+                    <td>1</td>
+                    <td>94</td>
+                    <td>89</td>
+                    <td>91</td>
+                    <td>274</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 12 - Table with Headers, Caption and Footer</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+        caption {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        thead {
+            background-color: #dbeafe;
+        }
+        tfoot {
+            background-color: #f3f4f6;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTML Table Example</h1>
+
+    <table>
+        <caption>Student Marks Report</caption>
+        <thead>
+            <tr>
+                <th scope="col">Roll No</th>
+                <th scope="col">Subject</th>
+                <th scope="col">Marks Obtained</th>
+                <th scope="col">Max Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <th scope="row">Web Designing</th>
+                <td>88</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>101</td>
+                <th scope="row">Programming in C</th>
+                <td>82</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>101</td>
+                <th scope="row">Mathematics</th>
+                <td>90</td>
+                <td>100</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Total</td>
+                <td>260</td>
+                <td>300</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

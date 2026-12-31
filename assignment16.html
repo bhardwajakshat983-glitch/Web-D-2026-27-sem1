@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 16 - Select, Textarea and Buttons</title>
+</head>
+<body>
+    <h1>Course Feedback Form</h1>
+
+    <form action="#" method="post">
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <optgroup label="Core Subjects">
+                <option value="html">Web Designing (HTML)</option>
+                <option value="c">Programming in C</option>
+                <option value="maths">Engineering Mathematics</option>
+            </optgroup>
+            <optgroup label="Electives">
+                <option value="python">Python Basics</option>
+                <option value="git">Git and GitHub</option>
+            </optgroup>
+        </select>
+        <br><br>
+
+        <label for="city">Preferred City (Multiple Allowed):</label><br>
+        <select id="city" name="city" size="3" multiple>
+            <option value="delhi">Delhi</option>
+            <option value="noida">Noida</option>
+            <option value="jaipur">Jaipur</option>
+            <option value="pune">Pune</option>
+        </select>
+        <br><br>
+
+        <label for="feedback">Your Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="5" cols="40" placeholder="Write your feedback here..."></textarea>
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+        <button type="reset">Reset Form</button>
+        <button type="button" onclick="alert('Thank you for visiting!')">Show Message</button>
+    </form>
+</body>
+</html>

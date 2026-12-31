@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <rect width="400" height="220" fill="#dbeafe"/>
+  <rect x="60" y="90" width="280" height="100" fill="#1e3a8a"/>
+  <polygon points="40,90 200,30 360,90" fill="#3b82f6"/>
+  <rect x="175" y="130" width="50" height="60" fill="#f8fafc"/>
+  <rect x="85" y="110" width="40" height="35" fill="#93c5fd"/>
+  <rect x="275" y="110" width="40" height="35" fill="#93c5fd"/>
+  <rect x="0" y="190" width="400" height="30" fill="#16a34a"/>
+  <text x="200" y="210" font-family="Arial" font-size="14" fill="#ffffff" text-anchor="middle">Sample College Campus</text>
+</svg>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 - Semantic and Non-Semantic Elements</title>
+    <style>
+        header, nav, section, article, aside, footer {
+            border: 1px solid #333;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        .box {
+            background-color: #f0f0f0;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        .highlight {
+            color: blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My College Webpage</h1>
+        <p>Semantic and Non-Semantic HTML Elements</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#about">About</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>Latest Article</h2>
+            <article>
+                <h3>Why Learn HTML?</h3>
+                <p>HTML is the foundation of every website on the internet.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h3>Quick Note</h3>
+            <p>Semantic tags describe the meaning of their content.</p>
+        </aside>
+
+        <div id="about" class="box">
+            <h3>Non-Semantic Elements</h3>
+            <p>This container uses a <span class="highlight">div</span> tag and this word uses a <span class="highlight">span</span> tag.</p>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Web Designing Workshop</p>
+    </footer>
+</body>
+</html>

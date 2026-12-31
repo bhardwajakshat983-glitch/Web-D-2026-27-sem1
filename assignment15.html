@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 15 - Form: Input Elements, Label and Fieldset</title>
+    <style>
+        fieldset {
+            margin-bottom: 16px;
+            padding: 14px;
+            max-width: 500px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: inline-block;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password"><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"><br>
+
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="15" max="60"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <p>Gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+
+            <p>Skills:</p>
+            <input type="checkbox" id="html" name="skills" value="html">
+            <label for="html">HTML</label>
+            <input type="checkbox" id="css" name="skills" value="css">
+            <label for="css">CSS</label>
+            <input type="checkbox" id="git" name="skills" value="git">
+            <label for="git">Git</label><br>
+
+            <label for="website">Portfolio URL:</label><br>
+            <input type="url" id="website" name="website"><br>
+
+            <label for="favcolor">Favorite Color:</label><br>
+            <input type="color" id="favcolor" name="favcolor"><br>
+
+            <label for="confidence">HTML Confidence (1-10):</label><br>
+            <input type="range" id="confidence" name="confidence" min="1" max="10"><br>
+
+            <label for="photo">Upload Photo:</label><br>
+            <input type="file" id="photo" name="photo"><br>
+        </fieldset>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

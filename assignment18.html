@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 18 - Accessible Student Admission Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #111;
+            background-color: #f9fafb;
+        }
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            background-color: #000;
+            color: #fff;
+            padding: 8px 12px;
+        }
+        .skip-link:focus {
+            position: static;
+            display: inline-block;
+        }
+        header {
+            background-color: #1e3a8a;
+            color: #fff;
+            padding: 16px 24px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 10px 0 0 0;
+            padding: 0;
+        }
+        nav li {
+            display: inline-block;
+            margin-right: 16px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:focus, nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        section {
+            background-color: #fff;
+            border: 1px solid #d1d5db;
+            padding: 18px;
+            margin-bottom: 20px;
+        }
+        .table-wrapper {
+            overflow-x: auto;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-align: left;
+        }
+        th, td {
+            border: 1px solid #374151;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        thead {
+            background-color: #dbeafe;
+        }
+        tfoot {
+            background-color: #f3f4f6;
+            font-weight: bold;
+        }
+        fieldset {
+            margin-bottom: 16px;
+            padding: 14px;
+            border: 1px solid #6b7280;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 6px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .inline-label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 12px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="number"],
+        input[type="file"],
+        select,
+        textarea {
+            width: 100%;
+            max-width: 450px;
+            padding: 6px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            padding: 10px 18px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        button:focus, input:focus, select:focus, textarea:focus, a:focus {
+            outline: 3px solid #2563eb;
+            outline-offset: 2px;
+        }
+        footer {
+            background-color: #1e3a8a;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>ABC Engineering College</h1>
+        <p>Student Admission Portal (2026-27)</p>
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses &amp; Fees</a></li>
+                <li><a href="#admission-form">Admission Form</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="overview">
+            <h2>Campus Overview</h2>
+            <p>Welcome to the official admission page for the academic session 2026-27. Complete the form below to apply for undergraduate programs.</p>
+            <figure>
+                <img src="assets/college.svg" alt="Illustration of ABC Engineering College building with a green lawn" width="400" height="220">
+                <figcaption>ABC Engineering College Main Campus</figcaption>
+            </figure>
+        </section>
+
+        <section id="courses">
+            <h2>Courses and Fee Structure</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Undergraduate Programs (2026-27)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Program</th>
+                            <th scope="col">Duration</th>
+                            <th scope="col">Total Seats</th>
+                            <th scope="col">Annual Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">B.Tech Computer Science</th>
+                            <td>4 Years</td>
+                            <td>120</td>
+                            <td>&#8377;1,20,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">B.Tech Information Technology</th>
+                            <td>4 Years</td>
+                            <td>60</td>
+                            <td>&#8377;1,10,000</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">BCA</th>
+                            <td>3 Years</td>
+                            <td>60</td>
+                            <td>&#8377;75,000</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="2">Total Intake</td>
+                            <td colspan="2">240 Students</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section id="admission-form">
+            <h2>Student Admission Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="student-name">Full Name *</label>
+                    <input type="text" id="student-name" name="student-name" placeholder="Enter your full name" minlength="3" required>
+
+                    <label for="student-email">Email Address *</label>
+                    <input type="email" id="student-email" name="student-email" placeholder="student@example.com" aria-describedby="email-note" required>
+                    <small id="email-note">Admission updates will be sent to this email.</small>
+
+                    <label for="student-phone">Mobile Number *</label>
+                    <input type="tel" id="student-phone" name="student-phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+
+                    <label for="student-dob">Date of Birth *</label>
+                    <input type="date" id="student-dob" name="student-dob" required>
+
+                    <p><strong>Gender *</strong></p>
+                    <input type="radio" id="gender-male" name="gender" value="male" required>
+                    <label class="inline-label" for="gender-male">Male</label>
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label class="inline-label" for="gender-female">Female</label>
+                    <input type="radio" id="gender-other" name="gender" value="other">
+                    <label class="inline-label" for="gender-other">Other</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic Details</legend>
+
+                    <label for="program">Select Program *</label>
+                    <select id="program" name="program" required>
+                        <option value="">-- Choose a program --</option>
+                        <option value="cse">B.Tech Computer Science</option>
+                        <option value="it">B.Tech Information Technology</option>
+                        <option value="bca">BCA</option>
+                    </select>
+
+                    <label for="percentage">12th Grade Percentage *</label>
+                    <input type="number" id="percentage" name="percentage" min="45" max="100" step="0.1" placeholder="e.g. 85.5" required>
+
+                    <label for="marksheet">Upload 12th Marksheet</label>
+                    <input type="file" id="marksheet" name="marksheet" accept=".pdf,.jpg,.jpeg,.png">
+
+                    <label for="address">Permanent Address *</label>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your full address" required></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Declaration</legend>
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label class="inline-label" for="agree">I confirm that all information provided above is true and correct.</label>
+                </fieldset>
+
+                <button type="submit">Submit Application</button>
+                <button type="reset">Reset Form</button>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Admission Helpdesk</h2>
+            <address>
+                ABC Engineering College<br>
+                Main Campus Road, India<br>
+                Email: <a href="mailto:admissions@example.com">admissions@example.com</a><br>
+                Phone: <a href="tel:+911234567890">+91 12345 67890</a>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ABC Engineering College. Web Designing Workshop Mini Project.</p>
+    </footer>
+</body>
+</html>
